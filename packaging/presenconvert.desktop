@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=PresenConvert
+Comment=Conversão local de apresentações Prezi
+Exec=presenconvert
+Icon=presenconvert
+Terminal=false
+Categories=Office;Utility;
+StartupNotify=true

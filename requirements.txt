@@ -1,0 +1,7 @@
+Pillow>=13.0.0
+CairoSVG>=2.7
+defusedxml>=0.7.1
+
+reportlab>=4.0
+
+Shapely>=2.0,<3
